@@ -15,8 +15,8 @@
 |---|---|
 | **Title** | Plinko Squad |
 | **Developer** | Natural Nomad (solo developer, South Korea) |
-| **Release Date** | Coming soon (TBA) |
-| **Demo** | Free demo available now on Steam — one full run on Easy · Steam Auto-Battler RPG Fest, November 16–23, 2026 |
+| **Release Date** | Q3 2027 |
+| **Demo** | Free demo available now on Steam — one full run on Easy |
 | **Price** | $9.99 (demo: free) |
 | **Platform** | Windows (Steam) |
 | **Genre** | Roguelite / Auto Battler / Strategy |
