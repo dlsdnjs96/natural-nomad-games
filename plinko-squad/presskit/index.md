@@ -68,18 +68,18 @@ Click an image to open the original file, or grab everything in the [.zip](./ass
 
 ## Screenshots
 
-1920×1080, from the current demo build (English UI). Click an image to open the original file.
+1920×1080, from the current development build, December 2026 (English UI). Click an image to open the original file.
 
 [![Screenshot 6 — Full formation before a fight](./assets/screenshot_06.jpg)](./assets/screenshot_06.jpg)
 
 | | |
 |---|---|
 | [![Screenshot 1 — Rapid plinko drops](./assets/screenshot_01.jpg)](./assets/screenshot_01.jpg) | [![Screenshot 2 — Hero synthesis](./assets/screenshot_02.jpg)](./assets/screenshot_02.jpg) |
-| [![Screenshot 3 — Kelly's flame vortex](./assets/screenshot_03.jpg)](./assets/screenshot_03.jpg) | [![Screenshot 4 — Rift portal charge](./assets/screenshot_04.jpg)](./assets/screenshot_04.jpg) |
+| [![Screenshot 3 — Kelly's flame vortex](./assets/screenshot_03.jpg)](./assets/screenshot_03.jpg) | [![Screenshot 4 — Choosing the next opponent](./assets/screenshot_04.jpg)](./assets/screenshot_04.jpg) |
 | [![Screenshot 5 — Victory](./assets/screenshot_05.jpg)](./assets/screenshot_05.jpg) | [![Screenshot 7 — Black hole scroll](./assets/screenshot_07.jpg)](./assets/screenshot_07.jpg) |
 | [![Screenshot 8 — Meteor scroll](./assets/screenshot_08.jpg)](./assets/screenshot_08.jpg) | [![Screenshot 9 — Floor 25 boss](./assets/screenshot_09.jpg)](./assets/screenshot_09.jpg) |
 | [![Screenshot 10 — Augment draft](./assets/screenshot_10.jpg)](./assets/screenshot_10.jpg) | [![Screenshot 11 — Sudden death](./assets/screenshot_11.jpg)](./assets/screenshot_11.jpg) |
-| [![Screenshot 12 — Plinko slot bench](./assets/screenshot_12.jpg)](./assets/screenshot_12.jpg) | |
+| [![Screenshot 12 — Swapping plinko slots](./assets/screenshot_12.jpg)](./assets/screenshot_12.jpg) | |
 
 ## About the Developer
 
