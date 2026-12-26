@@ -5,7 +5,7 @@
 
 [![Plinko Squad key art](./assets/keyart_main_1232x706.png)](./assets/keyart_main_1232x706.png)
 
-**[Download all logos, key art & screenshots (.zip)](./assets/plinko-squad-presskit.zip)** · [Steam page](https://store.steampowered.com/app/5324330/?utm_source=presskit&utm_medium=web&utm_campaign=demo_outreach) · [Trailer](https://youtu.be/8qHHumcHCrM) · [Discord](https://discord.gg/KYamXevqhJ)
+**[Download all logos, key art, thumbnail art & screenshots (.zip)](./assets/plinko-squad-presskit.zip)** · [Steam page](https://store.steampowered.com/app/5324330/?utm_source=presskit&utm_medium=web&utm_campaign=demo_outreach) · [Trailer](https://youtu.be/8qHHumcHCrM) · [Discord](https://discord.gg/KYamXevqhJ)
 
 ---
 
@@ -65,6 +65,16 @@ Click an image to open the original file, or grab everything in the [.zip](./ass
 | [![Key art, vertical](./assets/keyart_vertical_748x896.png)](./assets/keyart_vertical_748x896.png) | **Key art (vertical)** — 748×896<br>[Download](./assets/keyart_vertical_748x896.png) |
 | [![Key art without logo](./assets/keyart_hero_3840x1240.png)](./assets/keyart_hero_3840x1240.png) | **Key art without logo** — 3840×1240, for thumbnails<br>[Download](./assets/keyart_hero_3840x1240.png) |
 | [![Icon](./assets/icon.png)](./assets/icon.png) | **Icon** — 1024×1024<br>[Download](./assets/icon.png) |
+
+## Thumbnail Art
+
+Text-free art for video thumbnails, 1920×1080. One side is left open for your title, and each picture also comes mirrored. Click an image to open the original file.
+
+| | |
+|---|---|
+| [![Boss showdown](./assets/thumbnail_boss.jpg)](./assets/thumbnail_boss.jpg) | **Boss showdown**<br>[Download](./assets/thumbnail_boss.jpg) · [Mirrored](./assets/thumbnail_boss_mirrored.jpg) |
+| [![Kelly's flame vortex](./assets/thumbnail_flame_vortex.jpg)](./assets/thumbnail_flame_vortex.jpg) | **Kelly's flame vortex**<br>[Download](./assets/thumbnail_flame_vortex.jpg) · [Mirrored](./assets/thumbnail_flame_vortex_mirrored.jpg) |
+| [![Last one standing](./assets/thumbnail_last_one.jpg)](./assets/thumbnail_last_one.jpg) | **Last one standing**<br>[Download](./assets/thumbnail_last_one.jpg) · [Mirrored](./assets/thumbnail_last_one_mirrored.jpg) |
 
 ## Screenshots
 
